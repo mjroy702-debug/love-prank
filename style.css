@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Google Sans", sans-serif;
+    background-color: #f8c8df;
+    display: flex;
+    flex-direction: column;
+}
+.you {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+}
+.love-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 120px;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    bottom: 40px;
+}
+button {
+    padding: 3px 15px;
+    border: none;
+    border-radius: 35px;
+    cursor: pointer;
+    width: 100px;
+    height: 45px;
+    font-size: 25px;
+    font-weight: 700px;
+    background-color: #f580fb;
+    color: #77878;
+}
+.love {
+    font-size: 240px;
+    align-self: center;
+    position: relative;
+    left: 90px;
+}
+.proposal {
+    position: relative;
+    right: 150px;
+    font-family: "cursive", sans-serif;
+    letter-spacing: 1px;
+    font-weight: 700px;
+    font-size: 43px;
+    color: #ffffff;
+}
+p {
+    font-size: 36px;
+    color: #f637cd;
+    font-weight: 700px;
+}
+.hover-btn {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    user-select: none;
+}
